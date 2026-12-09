@@ -80,6 +80,12 @@ xlabel('Time n');
 ylabel('Amplitude'); 
 title('Inverse FFT OF X(K)');
 ```
+CALCULATIONS
+
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/a56e0570-122f-4a34-b6f5-bdde922fb572" />
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/4b70e95f-b3a1-405c-b3f0-88416a85211b" />
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/d0ef9ca7-e011-4823-b2a2-c0925fb0c69e" />
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/41233a7c-9ab5-4d33-a093-660877106625" />
 
 # OUTPUT (DIRECT) : 
 <img width="1852" height="951" alt="image" src="https://github.com/user-attachments/assets/88b85696-8f3f-4729-b00b-0260674ca445" />
